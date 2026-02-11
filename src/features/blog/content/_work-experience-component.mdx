@@ -1,17 +1,17 @@
 ---
 title: Work Experience
 description: Displays a list of work experiences with role details and durations.
-image: https://assets.chanhdai.com/images/blog/work-experience-component.webp?t=1750149861
+image: /images/projects.png
 category: components
 icon: work-experience
-createdAt: 2025-06-16
-updatedAt: 2025-12-27
+createdAt: 2026-02-11
+updatedAt: 2026-02-11
 ---
 
 <ComponentPreview
   className="**:data-[slot=component-preview]:min-h-0"
   name="work-experience-demo"
-  openInV0Url="https://chanhdai.com/r/work-experience-block-01.json"
+  openInV0Url="https://emmaagwu.com/r/work-experience-block-01.json"
   notProse={false}
   codeCollapsible
 />
@@ -25,8 +25,10 @@ updatedAt: 2025-12-27
 <TabsContent value="cli">
 
 ```bash
-npx shadcn add @ncdai/work-experience
+pnpm dlx shadcn add @emmaagwu/work-experience
 ```
+
+> **Note:** This CLI command is not yet available. Please follow the manual installation steps below.
 
 </TabsContent>
 
@@ -86,31 +88,47 @@ import type { ExperienceItemType } from "@/components/ncdai/work-experience";
 ```tsx
 const WORK_EXPERIENCE: ExperienceItemType[] = [
   {
-    id: "1",
-    companyName: "Acme Inc.",
-    companyLogo: "https://assets.chanhdai.com/images/companies/quaric.svg",
+    id: "kneesup-venues",
+    companyName: "Kneesup-Venues",
+    companyLogo: "/images/kneesup-logo.png",
     isCurrentEmployer: true,
     positions: [
       {
-        id: "1-1",
-        title: "Senior Software Engineer",
-        employmentPeriod: "Jan 2022 - Present",
-        employmentType: "Full-time",
+        id: "3e831244-8d8c-41e2-b2ce-7f3946956afd",
+        title: "FullStack Developer",
+        employmentPeriod: "2025 - Present",
+        employmentType: "Part-time",
         description:
-          "Leading a team of developers to build scalable web applications.",
+          "Actively shipping new features and enhancements for a live venue & event booking platform. Translating Figma designs into pixel-perfect, production-ready interfaces.",
         icon: "code",
-        skills: ["JavaScript", "React", "Node.js"],
+        skills: ["Next.js", "React", "Svelte", "SvelteKit", "Firebase"],
         isExpanded: true,
       },
+    ],
+  },
+  {
+    id: "freelance",
+    companyName: "Freelance Developer",
+    positions: [
       {
-        id: "1-2",
-        title: "Software Engineer",
-        employmentPeriod: "Jan 2020 - Dec 2021",
-        employmentType: "Full-time",
+        id: "f0becfba-057d-40db-b252-739e1654faa1",
+        title: "Full-stack Developer",
+        employmentPeriod: "2023 - Present",
+        employmentType: "Self-Employed",
         description:
-          "Developed and maintained web applications using modern technologies.",
+          "Designed, built, and deployed full-stack web applications tailored to client business needs. Implemented real-time features, API integrations, and interactive dashboards.",
         icon: "code",
-        skills: ["HTML", "CSS", "JavaScript"],
+        skills: ["JavaScript", "TypeScript", "React", "Node.js", "MongoDB"],
+      },
+      {
+        id: "alx-mentor",
+        title: "ALX Technical Mentor (Volunteer)",
+        employmentPeriod: "Dec 2024 - Feb 2025",
+        employmentType: "Volunteer · Remote",
+        description:
+          "Mentored 200+ aspiring software engineers on backend development best practices, debugging, and system design. Conducted code reviews and technical walkthroughs.",
+        icon: "code",
+        skills: ["Node.js", "Express.js", "PostgreSQL", "Docker", "AWS"],
       },
     ],
   },
@@ -175,7 +193,7 @@ type ExperienceItemType = {
 <ComponentPreview
   className="**:data-[slot=component-preview]:min-h-0"
   name="work-experience-demo"
-  openInV0Url="https://chanhdai.com/r/work-experience-block-01.json"
+  openInV0Url="https://emmaagwu.com/r/work-experience-block-01.json"
   notProse={false}
   codeCollapsible
 />

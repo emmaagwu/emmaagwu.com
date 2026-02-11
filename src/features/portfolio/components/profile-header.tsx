@@ -18,23 +18,27 @@ export function ProfileHeader() {
         </div>
 
         <a
-          href="https://vietnam.gov.vn/about-viet-nam"
+          href="https://www.nigeria.gov.ng"
           target="_blank"
           rel="noreferrer"
           className="absolute top-0 -left-px"
         >
-          {/* Flag of Viet Nam */}
+          {/* Flag of Nigeria */}
           <svg
             className="h-8 sm:h-9"
             viewBox="0 0 30 20"
             xmlns="http://www.w3.org/2000/svg"
           >
-            <title>Flag of Viet Nam</title>
-            <rect width="30" height="20" fill="#F00" />
-            <polygon
-              points="15,4 11.47,14.85 20.71,8.15 9.29,8.15 18.53,14.85"
-              fill="#FFEB00"
-            />
+            <title>Flag of Nigeria</title>
+
+            {/* Left green */}
+            <rect x="0" y="0" width="10" height="20" fill="#008753" />
+
+            {/* Middle white */}
+            <rect x="10" y="0" width="10" height="20" fill="#FFFFFF" />
+
+            {/* Right green */}
+            <rect x="20" y="0" width="10" height="20" fill="#008753" />
           </svg>
         </a>
       </div>
